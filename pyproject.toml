@@ -68,3 +68,21 @@ markers = "answer_not_cached"
 exclude_also = [
   "if t\\.TYPE_CHECKING:"
 ]
+
+[tool.uv.sources]
+advent-of-code-data = { workspace = true }
+
+[dependency-groups]
+dev = [
+    "advent-of-code-data",
+    "freezegun>=1.5.2",
+    "numpy>=2.0.2",
+    "pook>=2",
+    "pytest>=8.4.1",
+    "pytest-cov>=6.2.1",
+    "pytest-freezer>=0.4.9",
+    "pytest-mock>=3.14.1",
+    "pytest-raisin>=0.4",
+    "pytest-socket>=0.7.0",
+    "rich>=14.0.0",
+]
