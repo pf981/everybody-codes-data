@@ -3,6 +3,9 @@
 [![codecov](https://codecov.io/gh/wimglenn/advent-of-code-data/branch/main/graph/badge.svg)](https://app.codecov.io/gh/wimglenn/advent-of-code-data)
 ![womm](https://cdn.rawgit.com/nikku/works-on-my-machine/v0.2.0/badge.svg)
 
+**everybody-codes-data** is a modified version of [advent-of-code-data](https://github.com/wimglenn/advent-of-code-data) by Wim Glenn, adapted for use with [Everybody Codes](https://everybody.codes/).  
+**This is a work in progress.**
+
 # Advent of Code Data
 
 Speedhackers, get your puzzle data with a single import statement:
